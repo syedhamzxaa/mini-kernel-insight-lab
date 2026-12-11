@@ -1,6 +1,6 @@
 # Mini Kernel Insight Lab
 
-My Operating Systems semester project (4th semester). It's a menu-driven C program that
+Operating Systems semester project (4th semester), done as a group project with classmates. It's a menu-driven C program that
 simulates a few of the things an OS kernel does, so you can try them out from the terminal.
 
 ## Modules
