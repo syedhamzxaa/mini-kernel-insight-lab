@@ -18,7 +18,7 @@ void* independent_thread(void* arg) {
 void create_independent_thread() {
     pthread_t tid;
     pthread_create(&tid, NULL, independent_thread, NULL);
-    // You can optionally detach the thread if you're not joining
+    // wait for the thread to finish before going back to the menu
     pthread_join(tid,NULL);
 }
 
